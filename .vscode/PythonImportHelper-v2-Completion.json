@@ -1,0 +1,38 @@
+[
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "cadastrar_usuario",
+        "kind": 2,
+        "importPath": "Registrador_de_funcionario",
+        "description": "Registrador_de_funcionario",
+        "peekOfCode": "def cadastrar_usuario():\n    #Conectar banco de dado\n    conexao = sqlite3.connect(\"usuario.db\")\n    cursor = conexao.cursor()\n    #criar as tabela do banco de dados\n    cursor.execute(\"\"\"\n    CREATE TABLE IF NOT EXISTS usuario (\n    usuario TEXT,\n    senha TEXT,\n    gmail TEXT",
+        "detail": "Registrador_de_funcionario",
+        "documentation": {}
+    },
+    {
+        "label": "login",
+        "kind": 2,
+        "importPath": "Registrador_de_funcionario",
+        "description": "Registrador_de_funcionario",
+        "peekOfCode": "def login():\n    #Conecatar ao banco de dados\n    conexao = sqlite3.connect(\"usuario.db\")\n    #Mexer no banco de dados\n    cursor= conexao.cursor()\n    gmail = str(input(\"Digite seu gmail \"))\n    senha = str(input(\"Digite sua senha \"))\n    #puxar dados do meu banco de dado\n    cursor.execute(\"\"\"\n    SELECT * FROM usuario",
+        "detail": "Registrador_de_funcionario",
+        "documentation": {}
+    },
+    {
+        "label": "menu",
+        "kind": 2,
+        "importPath": "Registrador_de_funcionario",
+        "description": "Registrador_de_funcionario",
+        "peekOfCode": "def menu():\n    while True:\n        print(\"_\" * 30 , \"\\n\")\n        #Opção\n        print(\"1 - Registrar Usuario\")\n        print(\"2 - Login de Usuario\")\n        print(\"3 - Sair\")\n        print(\"_\" * 30 , \"\\n\")\n        #Escolha\n        opcao = str(input(\"Escolha uma opção: \")).lower().strip()",
+        "detail": "Registrador_de_funcionario",
+        "documentation": {}
+    }
+]
